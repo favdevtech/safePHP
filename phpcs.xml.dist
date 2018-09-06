@@ -10,7 +10,7 @@
     <rule ref="PSR2"/>
 
     <!-- Paths to check -->
-    <file>src</file>
+    <file>lib</file>
 
     <rule ref="Generic.Files.LineLength">
         <properties>
